@@ -1,0 +1,15 @@
+# Build & release outputs
+build/
+dist/
+*.dmg
+*.zip
+
+# macOS metadata
+.DS_Store
+._*
+
+# Swift / Xcode
+.swiftpm/
+.build/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
